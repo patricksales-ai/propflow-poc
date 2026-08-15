@@ -1,0 +1,22 @@
+[
+  { "propertyId": "P1", "unitId": "U101", "utilityType": "electric", "period": "2026-01", "amount": 120, "sourceChargeId": "C-1001" },
+  { "propertyId": "P1", "unitId": "U101", "utilityType": "electric", "period": "2026-02", "amount": 118, "sourceChargeId": "C-1002" },
+  { "propertyId": "P1", "unitId": "U101", "utilityType": "electric", "period": "2026-03", "amount": 125, "sourceChargeId": "C-1003" },
+  { "propertyId": "P1", "unitId": "U101", "utilityType": "electric", "period": "2026-04", "amount": 119, "sourceChargeId": "C-1004" },
+  { "propertyId": "P1", "unitId": "U101", "utilityType": "electric", "period": "2026-05", "amount": 305, "sourceChargeId": "C-1005" },
+  { "propertyId": "P1", "unitId": "U101", "utilityType": "electric", "period": "2026-06", "amount": 250, "sourceChargeId": "C-1006" },
+
+  { "propertyId": "P1", "unitId": "U101", "utilityType": "water", "period": "2026-01", "amount": 55, "sourceChargeId": "C-2001" },
+  { "propertyId": "P1", "unitId": "U101", "utilityType": "water", "period": "2026-02", "amount": 57, "sourceChargeId": "C-2002" },
+  { "propertyId": "P1", "unitId": "U101", "utilityType": "water", "period": "2026-03", "amount": 54, "sourceChargeId": "C-2003" },
+  { "propertyId": "P1", "unitId": "U101", "utilityType": "water", "period": "2026-04", "amount": 56, "sourceChargeId": "C-2004" },
+  { "propertyId": "P1", "unitId": "U101", "utilityType": "water", "period": "2026-05", "amount": 58, "sourceChargeId": "C-2005" },
+  { "propertyId": "P1", "unitId": "U101", "utilityType": "water", "period": "2026-06", "amount": 55, "sourceChargeId": "C-2006" },
+
+  { "propertyId": "P1", "unitId": "U102", "utilityType": "electric", "period": "2026-01", "amount": 90, "sourceChargeId": "C-3001" },
+  { "propertyId": "P1", "unitId": "U102", "utilityType": "electric", "period": "2026-02", "amount": 92, "sourceChargeId": "C-3002" },
+  { "propertyId": "P1", "unitId": "U102", "utilityType": "electric", "period": "2026-03", "amount": 91, "sourceChargeId": "C-3003" },
+  { "propertyId": "P1", "unitId": "U102", "utilityType": "electric", "period": "2026-04", "amount": 93, "sourceChargeId": "C-3004" },
+  { "propertyId": "P1", "unitId": "U102", "utilityType": "electric", "period": "2026-05", "amount": 94, "sourceChargeId": "C-3005" },
+  { "propertyId": "P1", "unitId": "U102", "utilityType": "electric", "period": "2026-06", "amount": 92, "sourceChargeId": "C-3006" }
+]

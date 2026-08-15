@@ -1,0 +1,18 @@
+[
+  {
+    "leaseId": "L-101",
+    "unitId": "U101",
+    "clauses": [
+      { "ref": "7.1", "text": "Landlord is responsible for maintaining the HVAC system, roof, and structural elements of the unit." },
+      { "ref": "7.2", "text": "Tenant is responsible for routine upkeep including replacing light bulbs, unclogging drains caused by tenant use, and interior cleanliness." }
+    ]
+  },
+  {
+    "leaseId": "L-102",
+    "unitId": "U102",
+    "clauses": [
+      { "ref": "5.3", "text": "Landlord shall maintain all plumbing systems and water heaters serving the premises." },
+      { "ref": "5.4", "text": "Tenant is responsible for damage caused by negligence or misuse of the premises." }
+    ]
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "name": "propflow-poc",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Proof-of-concept for a property-management automation: Rent Manager + Microsoft 365 sync, maintenance-email triage (tenant vs. landlord) with LLM guardrails, and deterministic utility-cost anomaly detection.",
+  "type": "module",
+  "scripts": {
+    "poc": "tsx src/index.ts",
+    "poc:triage": "tsx src/index.ts --only=triage",
+    "poc:anomalies": "tsx src/index.ts --only=anomalies",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx test/anomalies.test.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.0",
+    "@supabase/supabase-js": "^2.45.0",
+    "dotenv": "^16.4.5",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

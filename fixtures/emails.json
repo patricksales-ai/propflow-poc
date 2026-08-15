@@ -1,0 +1,35 @@
+[
+  {
+    "graphMessageId": "AAMkAGEXAMPLE-0001",
+    "mailbox": "maintenance@demo-pm.com",
+    "receivedAt": "2026-06-02T14:11:00Z",
+    "from": "tenant.a@example.com",
+    "subject": "Clogged bathroom drains",
+    "body": "The bathroom drains are clogged again from hair, and unclogging them myself hasn't worked. Can someone come out?",
+    "propertyId": "P1",
+    "unitId": "U101",
+    "leaseId": "L-101"
+  },
+  {
+    "graphMessageId": "AAMkAGEXAMPLE-0002",
+    "mailbox": "maintenance@demo-pm.com",
+    "receivedAt": "2026-06-03T09:20:00Z",
+    "from": "tenant.a@example.com",
+    "subject": "AC not cooling",
+    "body": "The HVAC system stopped cooling and there is a structural crack forming near the ceiling.",
+    "propertyId": "P1",
+    "unitId": "U101",
+    "leaseId": "L-101"
+  },
+  {
+    "graphMessageId": "AAMkAGEXAMPLE-0003",
+    "mailbox": "maintenance@demo-pm.com",
+    "receivedAt": "2026-06-04T17:05:00Z",
+    "from": "tenant.b@example.com",
+    "subject": "Utility charges look high",
+    "body": "My utility charges look unusually high this month, can someone check whether something is wrong?",
+    "propertyId": "P1",
+    "unitId": "U102",
+    "leaseId": "L-102"
+  }
+]
